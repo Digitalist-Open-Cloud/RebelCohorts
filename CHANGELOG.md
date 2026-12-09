@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+
+- Requires Matomo 6.
+
 ### Added
 
 - "Cohorts" in the reporting menu: the visitors who came for the first time in the same day, week or month, and how many of them came back or converted a goal in the periods after, and the revenue they have brought in.
