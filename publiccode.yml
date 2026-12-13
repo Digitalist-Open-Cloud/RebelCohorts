@@ -1,0 +1,43 @@
+publiccodeYmlVersion: "0"
+
+name: "Rebel Cohorts"
+url: "https://github.com/Digitalist-Open-Cloud/RebelCohorts"
+platforms:
+  - web
+categories:
+  - data-analytics
+developmentStatus: stable
+softwareType: addon
+
+organisation:
+  uri: "https://digitalist.cloud"
+  name: Digitalist Open Cloud
+
+description:
+  en:
+    shortDescription: "Shows whether new visitors come back: how many of those who came for the first time in a period return or convert after."
+    longDescription: |
+      Rebel Cohorts is a plugin for Matomo. A cohort is the visitors who came for the first
+      time in the same day, week or month. The plugin follows each cohort through the periods
+      after: how many of them came back, how many converted a goal and what revenue they
+      brought. It needs no change to the tracking code.
+    features:
+      - "Retention of new visitors by day, week or month"
+      - "Conversions of a goal or orders per cohort"
+      - "Revenue per new visitor in a cohort"
+      - "Uses the data Matomo already has"
+
+legal:
+  license: GPL-3.0-or-later
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Digitalist Open Cloud
+      email: cloud@digitalist.com
+
+localisation:
+  localisationReady: true
+  availableLanguages:
+    - en
+    - sv
